@@ -16,10 +16,3 @@ Hello, I am Alexandre a junior developer and Linux enthusiast with experience in
 </p>
 
 ---
-
-<p align="center">
-  
-- [**Personal Website**](https://alexandreck.dev)
-- [**LinkedIn**](https://www.linkedin.com/in/alexandre-ck/)
-
-</p>
