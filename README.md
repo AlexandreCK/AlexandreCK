@@ -11,8 +11,8 @@ Hello, I am Alexandre a junior developer and Linux enthusiast with experience in
 
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlexandreCK&layout=compact&theme=tokyonight" height="140"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=AlexandreCK&theme=tokyonight" height="140"/>
+  <img src="./top-langs.svg" alt="Top Languages" height="140"/>
+  <img src="https://streak-stats.demolab.com/?user=AlexandreCK&theme=tokyonight" alt="GitHub Streak" height="140"/>
 </p>
 
 ---
