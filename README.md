@@ -5,7 +5,7 @@ Hello, I am Alexandre a junior developer and Linux enthusiast with experience in
 
 ---
 
-<p align="center"> <a href="https://skillicons.dev"> <img src="https://skillicons.dev/icons?i=bash,rust,python,javascript,nodejs,php,mysql,docker,git,linux,arch,debian&perline=6" /> </a> </p>
+<p align="center"> <a href="https://skillicons.dev"> <img src="https://skillicons.dev/icons?i=linux,arch,debian,python,bash,rust,git,javascript,php,mysql&perline=5" /> </a> </p>
 
 ---
 
